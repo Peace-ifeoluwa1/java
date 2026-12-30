@@ -1,0 +1,71 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+img{
+  display: block;
+  margin: 30px auto;
+ width: 500px;
+ margin-top: 40px;
+ margin-bottom: 35px;
+}
+
+#container{
+  width: 700px;
+  height: 60px;
+  border: 1px solid rgba(0, 0, 0, 0.495);
+  margin: 0 auto;
+  border-radius: 40px;
+  padding: 20px;
+  margin-bottom: 70px;
+  gap: 15px; /* space between the icons */
+}
+#container input{
+  width: 70%;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+.fa-magnifying{
+  color: rgba(0, 0, 0, 0.495);
+  font-size: 18px;
+}
+.fa-microphone{
+  color: blue;
+  margin-left: 120px;
+  cursor: pointer;
+  margin-right: 1px;
+}
+
+.fa-camera{
+  color: blue;
+cursor: pointer;
+margin-right: 20px;
+}
+
+.library{
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+button{
+border: 1px solid transparent;
+  padding: 10px 18px;
+  background-color: rgba(0, 0, 0, 0.132);
+  border-radius: 4px;
+  font-size: 14px;
+cursor: pointer;
+}
+
+.language{
+  margin-top: 30px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.hausa{
+  color: rgb(23, 23, 207);
+}
